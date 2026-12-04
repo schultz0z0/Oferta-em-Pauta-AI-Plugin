@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "oferta-em-pauta-ia",
+  "version": "0.1.0",
+  "description": "Cliente do serviço Oferta em Pauta IA da ENS.",
+  "author": {
+    "name": "ENS"
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/configurar-ens/SKILL.md",
+      "interface": {
+        "displayName": "Oferta em Pauta IA",
+        "shortDescription": "Avalie novas ofertas com o Chief ENS.",
+        "developerName": "ENS",
+        "category": "Productivity"
+      }
+    }
+  }
+}

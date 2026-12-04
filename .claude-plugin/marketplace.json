@@ -1,0 +1,13 @@
+{
+  "name": "ens-oferta-em-pauta",
+  "owner": {
+    "name": "ENS"
+  },
+  "plugins": [
+    {
+      "name": "oferta-em-pauta-ia",
+      "source": "./plugin",
+      "description": "Análise de viabilidade de cursos com o Chief ENS."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "oferta-em-pauta-ia",
+  "version": "0.1.0",
+  "description": "Cliente do serviço Oferta em Pauta IA da ENS.",
+  "author": {
+    "name": "ENS"
+  }
+}
